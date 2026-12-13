@@ -14,7 +14,7 @@ public class Main {
             PRUEBA MAESTRO
         ---------------------
          */
-        Maestro profePoo = new Maestro(1, "Yosafat Jetsemani", "Samano", "yosamano@uveg.edu.mx");
+        Maestro profePoo = new Maestro(1, "Yosaf Jetsemani", "Samano", "yosamano@uveg.edu.mx");
         profePoo.imprimirEncabezado();
         profePoo.imprimirPerfil();
         
